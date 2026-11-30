@@ -27,6 +27,7 @@ a {
   color: #A9812B;
   font-weight: bold;
   text-decoration: none;
+  transition: color 0.3s ease;
 }
 
 a:hover {
@@ -64,6 +65,21 @@ a:hover {
 
 .card-intro a {
   color: #E3C46E;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  background-color: #C9A13B;
+  color: #1E1B16 !important;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #E3C46E;
+  text-decoration: none;
 }
 
 .subtitle {
